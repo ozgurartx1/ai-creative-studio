@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Markalar için yaratıcı kampanya brief'i ve sosyal medya içerik fikirleri oluşturan mini araç.">
+  <title>Creative Studio | Kampanya Fikir Asistanı</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">C</span> CREATIVE STUDIO</a>
+    <span class="top-note">A SIMPLE CREATIVE TOOLKIT</span>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <p class="eyebrow">FİKRİNİ HAREKETE GEÇİR</p>
+      <h1>Bir sonraki iyi fikrin<br><span>burada başlasın.</span></h1>
+      <p class="intro-copy">Markan için birkaç bilgi gir. Kampanya yönü, içerik fikirleri ve örnek sosyal medya metinleri oluştur.</p>
+    </section>
+
+    <section class="workspace">
+      <form id="idea-form" class="panel form-panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow">01 / BRIEF</p><h2>Markanı tanıyalım</h2></div>
+          <span class="step">01</span>
+        </div>
+
+        <label for="brand">Marka / işletme adı</label>
+        <input id="brand" name="brand" placeholder="Örn. Nova Coffee" required maxlength="50">
+
+        <label for="product">Ürün veya hizmet</label>
+        <input id="product" name="product" placeholder="Örn. Yeni nesil soğuk kahve" required maxlength="80">
+
+        <label for="audience">Hedef kitle</label>
+        <select id="audience" name="audience">
+          <option value="Genç ve şehirli tüketiciler">Genç ve şehirli tüketiciler</option>
+          <option value="Üniversite öğrencileri">Üniversite öğrencileri</option>
+          <option value="Yoğun çalışan profesyoneller">Yoğun çalışan profesyoneller</option>
+          <option value="Aileler ve yerel müşteriler">Aileler ve yerel müşteriler</option>
+          <option value="Premium ürün tercih eden tüketiciler">Premium ürün tercih eden tüketiciler</option>
+        </select>
+
+        <label for="tone">Marka dili</label>
+        <select id="tone" name="tone">
+          <option value="Samimi ve enerjik">Samimi ve enerjik</option>
+          <option value="Premium ve minimal">Premium ve minimal</option>
+          <option value="Cesur ve eğlenceli">Cesur ve eğlenceli</option>
+          <option value="Güven veren ve profesyonel">Güven veren ve profesyonel</option>
+        </select>
+
+        <label for="goal">Kampanya hedefi</label>
+        <select id="goal" name="goal">
+          <option value="Marka bilinirliğini artırmak">Marka bilinirliğini artırmak</option>
+          <option value="Satış ve siparişleri artırmak">Satış ve siparişleri artırmak</option>
+          <option value="Yeni ürün lansmanı yapmak">Yeni ürün lansmanı yapmak</option>
+          <option value="Sosyal medya etkileşimini artırmak">Sosyal medya etkileşimini artırmak</option>
+        </select>
+
+        <button class="primary-button" type="submit">Yaratıcı brief oluştur <span>↗</span></button>
+        <p class="form-hint">Bu demo, girilen bilgilere göre hazır içerik şablonları üretir. Harici bir AI servisine bağlanmaz.</p>
+      </form>
+
+      <section class="panel output-panel" aria-live="polite">
+        <div class="panel-heading">
+          <div><p class="eyebrow">02 / SONUÇ</p><h2>Yaratıcı yönün</h2></div>
+          <span class="step">02</span>
+        </div>
+        <div id="empty-state" class="empty-state">
+          <div class="spark">✳</div>
+          <h3>Fikirlerini burada gör</h3>
+          <p>Brief alanlarını doldur ve ilk kampanya taslağını oluştur.</p>
+        </div>
+        <div id="results" class="results" hidden>
+          <div class="result-block">
+            <p class="result-label">KAMPANYA FİKRİ</p>
+            <h3 id="campaign-title"></h3>
+            <p id="campaign-description"></p>
+          </div>
+          <div class="result-block">
+            <p class="result-label">İÇERİK FİKİRLERİ</p>
+            <ol id="content-ideas"></ol>
+          </div>
+          <div class="result-block">
+            <p class="result-label">ÖRNEK SOSYAL MEDYA METNİ</p>
+            <p id="caption" class="caption"></p>
+          </div>
+          <button id="copy-button" class="secondary-button" type="button">Sonuçları kopyala</button>
+        </div>
+      </section>
+    </section>
+    <footer>CREATIVE STUDIO <span>·</span> Built for ideas, made to be simple.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

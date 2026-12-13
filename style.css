@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #f3f1ec;
+  --ink: #20211f;
+  --muted: #777970;
+  --line: #deded6;
+  --accent: #d9ff64;
+  --panel: #fffefa;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'DM Sans', sans-serif; }
+.topbar { height: 76px; padding: 0 6vw; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-size: 12px; font-weight: 700; letter-spacing: .14em; }
+.brand-mark { display: grid; place-items: center; width: 30px; height: 30px; background: var(--accent); border-radius: 50%; font: 700 18px 'Space Grotesk'; letter-spacing: 0; }
+.top-note, .eyebrow, .result-label { font-size: 10px; font-weight: 700; letter-spacing: .16em; color: var(--muted); }
+.shell { width: min(1120px, 88vw); margin: 0 auto; }
+.intro { padding: 72px 0 48px; max-width: 650px; }
+.intro .eyebrow { color: #667a25; }
+h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
+h1 { font-size: clamp(42px, 6vw, 72px); line-height: .99; letter-spacing: -.065em; margin: 18px 0; }
+h1 span { color: #8b9d42; }
+.intro-copy { max-width: 490px; color: var(--muted); line-height: 1.7; font-size: 15px; }
+.workspace { display: grid; grid-template-columns: .9fr 1.1fr; gap: 18px; align-items: stretch; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
+.panel-heading { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 27px; }
+.panel-heading .eyebrow { margin: 0 0 8px; }
+h2 { font-size: 23px; letter-spacing: -.045em; margin: 0; }
+.step { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--line); border-radius: 50%; color: var(--muted); font-size: 11px; }
+label { display: block; margin: 17px 0 8px; font-size: 12px; font-weight: 700; }
+input, select { width: 100%; border: 1px solid var(--line); border-radius: 9px; background: #fff; padding: 13px 14px; font: inherit; font-size: 13px; color: var(--ink); outline: none; }
+input:focus, select:focus { border-color: #879c3b; box-shadow: 0 0 0 3px #d9ff6444; }
+.primary-button, .secondary-button { border: 0; border-radius: 9px; padding: 14px 17px; font: 700 13px 'DM Sans'; cursor: pointer; }
+.primary-button { width: 100%; margin-top: 24px; display: flex; justify-content: space-between; align-items: center; background: var(--accent); color: var(--ink); }
+.primary-button:hover { background: #c9f044; }
+.primary-button span { font-size: 19px; }
+.form-hint { font-size: 10px; color: var(--muted); line-height: 1.5; margin: 12px 0 0; }
+.output-panel { min-height: 650px; }
+.empty-state { min-height: 450px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 30px; }
+.spark { width: 58px; height: 58px; display: grid; place-items: center; border-radius: 50%; background: #f0f3e4; color: #82943b; font-size: 30px; }
+.empty-state h3 { margin: 20px 0 7px; font-size: 20px; }
+.empty-state p { max-width: 260px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.results { display: grid; gap: 22px; }
+.result-block { border-top: 1px solid var(--line); padding-top: 17px; }
+.result-label { margin: 0 0 11px; color: #82943b; }
+.result-block h3 { margin: 0 0 8px; font-size: 21px; letter-spacing: -.04em; }
+.result-block p:not(.result-label) { color: #65675f; font-size: 13px; line-height: 1.7; }
+#content-ideas { padding-left: 20px; color: #55574f; font-size: 13px; line-height: 1.8; }
+.caption { background: #f5f5ef; border-radius: 10px; padding: 15px; white-space: pre-line; }
+.secondary-button { background: var(--ink); color: white; }
+.secondary-button:hover { background: #41433e; }
+footer { padding: 34px 0 42px; color: var(--muted); font-size: 10px; letter-spacing: .12em; }
+footer span { padding: 0 7px; }
+[hidden] { display: none !important; }
+@media (max-width: 780px) {
+  .topbar { height: 64px; padding: 0 6vw; }
+  .top-note { display: none; }
+  .intro { padding: 52px 0 32px; }
+  .workspace { grid-template-columns: 1fr; }
+  .panel { padding: 22px; }
+  .output-panel { min-height: 480px; }
+  .empty-state { min-height: 300px; }
+}
